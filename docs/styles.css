@@ -251,7 +251,7 @@ a:focus-visible {
   filter: saturate(.68) contrast(.97);
 }
 
-.projects, .credentials {
+.projects, .project-showcase, .credentials {
   padding-block: 2.1rem clamp(3.5rem, 7vw, 5.25rem);
   border-top: 1px solid var(--line);
 }
@@ -376,6 +376,24 @@ a:focus-visible {
 
 .log-report pre, .log-report code { font: inherit; }
 .terminal-prompt, .report-section { color: var(--on-pine-accent); }
+
+/* DH Rebirth showcase */
+
+.project-showcase { align-items: center; }
+
+.project-showcase-links {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1.25rem;
+}
+
+.project-showcase-cover {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
 
 /* Certifications */
 
@@ -693,7 +711,7 @@ a:focus-visible {
   }
 
   .site-header, .site-footer, .skip, .book-download { display: none; }
-  .hero, .projects, .about, .books-band, .article-header, .prose { padding-block: 1rem; }
+  .hero, .projects, .project-showcase, .about, .books-band, .article-header, .prose { padding-block: 1rem; }
   .book-entry { break-inside: avoid; }
   .hero h1 { font-size: 4.5rem; }
   .portrait::before { display: none; }
