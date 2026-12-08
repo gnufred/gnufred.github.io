@@ -33,7 +33,7 @@
     --link-visited: #bfa6c8;
   }
 
-  .site-links img, .credential-list img { filter: invert(1); }
+  .site-links a > img, .credential-list img { filter: invert(1); }
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -115,7 +115,10 @@ a:focus-visible {
 }
 
 .site-links a { gap: .45rem; }
-.site-links img { flex: none; }
+.site-links :is(img, picture) {
+  display: block;
+  flex: none;
+}
 
 .site-links a:hover, .site-footer a:hover { text-decoration: underline; }
 
