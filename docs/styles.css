@@ -253,8 +253,9 @@ a:focus-visible {
 
 .projects, .project-showcase, .credentials {
   padding-block: 2.1rem clamp(3.5rem, 7vw, 5.25rem);
-  border-top: 1px solid var(--line);
 }
+
+.project-showcase, .credentials { border-top: 1px solid var(--line); }
 
 /* Open-source projects */
 
